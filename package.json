@@ -1,0 +1,28 @@
+{
+  "name": "aplikasi-hp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hapes17/kas-keuangan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hapes17/kas-keuangan/issues"
+  },
+  "homepage": "https://github.com/Hapes17/kas-keuangan#readme",
+  "dependencies": {
+    "@capacitor-community/sqlite": "^9.0.0",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/local-notifications": "^9.0.1"
+  }
+}
