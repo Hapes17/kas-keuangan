@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.gradle/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+kas-backup-*.json
+kas-transaksi-*.csv
+*.sqlite
+*.db
